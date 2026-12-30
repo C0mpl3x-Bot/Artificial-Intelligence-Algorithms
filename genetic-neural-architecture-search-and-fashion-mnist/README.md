@@ -1,6 +1,8 @@
 # Genetic Neural Architecture Search and Fashion-MNIST
 
-[Assignment brief](genetic-neural-architecture-search-and-fashion-mnist-brief.pdf) · [Python implementation](code/) · [Written coursework answers](genetic-neural-architecture-search-and-fashion-mnist-report.pdf)
+- [Assignment brief](genetic-neural-architecture-search-and-fashion-mnist-brief.pdf)
+- [Python implementation](code/)
+- [Written coursework answers](genetic-neural-architecture-search-and-fashion-mnist-report.pdf)
 
 ## Overview
 

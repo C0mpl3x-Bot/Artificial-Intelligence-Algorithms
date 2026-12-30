@@ -1,6 +1,8 @@
 # Square Root Optimisation and Tube Route Search
 
-[Assignment brief](square-root-optimisation-and-tube-route-search-brief.pdf) · [Python implementation](code/) · [Written coursework answers](square-root-optimisation-and-tube-route-search-report.pdf)
+- [Assignment brief](square-root-optimisation-and-tube-route-search-brief.pdf)
+- [Python implementation](code/)
+- [Written coursework answers](square-root-optimisation-and-tube-route-search-report.pdf)
 
 ## Overview
 
