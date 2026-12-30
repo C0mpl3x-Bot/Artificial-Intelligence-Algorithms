@@ -1,0 +1,9 @@
+# Direct dependencies inferred from source; validate compatible versions in your environment.
+pandas
+numpy
+matplotlib
+scipy
+librosa
+scikit-learn
+torch
+torchvision

@@ -1,0 +1,11 @@
+# Local PCVC and Fashion-MNIST inputs, generated checkpoints
+/*.mat
+/FashionMNIST/
+/data/
+*.pth
+*.pt
+/Mat files/
+
+# Saved models used in this coursework
+!/best_net.pth
+!/best_cnn.pth
