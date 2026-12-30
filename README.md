@@ -4,6 +4,8 @@ This repository contains two projects completed during my MSc in Artificial Inte
 
 ## Projects
 
+Click a project name for its overview, algorithm details, and instructions for running the scripts.
+
 | Project | Description | Main algorithms | Documents |
 | --- | --- | --- | --- |
 | [Square Root Optimisation and Tube Route Search](square-root-optimisation-and-tube-route-search/README.md) | Square-root estimation and route-finding algorithms for the London Underground. | **[Square-root estimation](square-root-optimisation-and-tube-route-search/code/sqrt_agent.py)**<br>Optimisation using absolute error and squared error.<br><br>**[Tube route search](square-root-optimisation-and-tube-route-search/code/search.py)**<br>Breadth-first search (BFS), depth-first search (DFS), uniform-cost search (UCS), UCS with a line-change penalty, and zone-guided heuristic search. | [Written coursework answers](square-root-optimisation-and-tube-route-search/square-root-optimisation-and-tube-route-search-report.pdf)<br><br>[Assignment brief](square-root-optimisation-and-tube-route-search/square-root-optimisation-and-tube-route-search-brief.pdf) |
@@ -16,8 +18,6 @@ From the repository root, install the dependencies in a fresh Python virtual env
 ```bash
 python -m pip install -r requirements.txt
 ```
-
-The individual project READMEs outline the data and additional setup required to run each experiment.
 
 ## Folder structure
 
