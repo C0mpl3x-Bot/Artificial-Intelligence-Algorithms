@@ -59,6 +59,7 @@ square-root-optimisation-and-tube-route-search/
 ├── square-root-optimisation-and-tube-route-search-brief.pdf
 ├── square-root-optimisation-and-tube-route-search-report.pdf
 └── code/
+    ├── .gitignore
     ├── search.py
     ├── sqrt_agent.py
     └── tubedata.csv

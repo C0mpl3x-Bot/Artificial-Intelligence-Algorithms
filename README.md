@@ -24,7 +24,26 @@ The individual project READMEs outline the data and additional setup required to
 ~~~text
 Artificial-Intelligence-Algorithms/
 ├── README.md
+├── .gitignore
 ├── genetic-neural-architecture-search-and-fashion-mnist/
+│   ├── README.md
+│   ├── genetic-neural-architecture-search-and-fashion-mnist-brief.pdf
+│   ├── genetic-neural-architecture-search-and-fashion-mnist-report.pdf
+│   └── code/
+│       ├── .gitignore
+│       ├── best_cnn.pth
+│       ├── best_net.pth
+│       ├── best_net.py
+│       ├── cnn.py
+│       └── genetic.py
 ├── requirements.txt
 └── square-root-optimisation-and-tube-route-search/
+    ├── README.md
+    ├── square-root-optimisation-and-tube-route-search-brief.pdf
+    ├── square-root-optimisation-and-tube-route-search-report.pdf
+    └── code/
+        ├── .gitignore
+        ├── search.py
+        ├── sqrt_agent.py
+        └── tubedata.csv
 ~~~

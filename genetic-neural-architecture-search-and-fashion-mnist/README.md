@@ -87,6 +87,7 @@ genetic-neural-architecture-search-and-fashion-mnist/
 ├── genetic-neural-architecture-search-and-fashion-mnist-brief.pdf
 ├── genetic-neural-architecture-search-and-fashion-mnist-report.pdf
 └── code/
+    ├── .gitignore
     ├── best_cnn.pth
     ├── best_net.pth
     ├── best_net.py
